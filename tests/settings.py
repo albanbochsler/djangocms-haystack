@@ -68,5 +68,4 @@ HELPER_SETTINGS = {
     "CMS_PLACEHOLDER_CONF": {
         "content": {},
     },
-    "CMS_CONFIRM_VERSION4": True,
 }
